@@ -35,7 +35,9 @@ The format, its rules and the tools are in [girvi-sdk](https://github.com/anant-
 - **The catalog repeats the bundle.** Its `api`, `events`, `fields` and `http_hosts` must equal the bundle's
   `plugin.json`; `girvi plugin publish` copies them and the check compares them.
 
-`girvi registry check` runs the same checks locally (`--offline` skips the downloads).
+`girvi registry check` runs the same checks locally (`--offline` skips the downloads). In a
+checkout of this repository, `go tool girvi registry check` runs the girvi-sdk release CI uses,
+pinned in `go.mod`.
 
 ## License
 
