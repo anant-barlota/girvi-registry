@@ -5,3 +5,11 @@ updates:
     directory: /
     schedule:
       interval: weekly
+  # Keeps the catalog's rules those of the latest girvi-sdk release, the same
+  # rules Girvi installs by.
+  - package-ecosystem: gomod
+    directory: /
+    schedule:
+      interval: daily
+    allow:
+      - dependency-name: github.com/anant-barlota/girvi-sdk

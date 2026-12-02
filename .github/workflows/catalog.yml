@@ -1,19 +1,19 @@
 # Checks the catalog and publishes it when it reaches main. A proposed change is
-# checked by catalog-pr.yml.
+# checked by catalog-pr.yml. The rules are those of the girvi-sdk release
+# pinned in go.mod (the girvi tool); Go's checksum database makes a released
+# version immutable, and Dependabot proposes each new one.
 name: Catalog
 
 on:
   push:
     branches: [main]
+  # A new girvi-sdk release (Dependabot): the catalog must still pass its rules.
+  pull_request:
+    paths: [go.mod, go.sum]
   workflow_dispatch:
 
 permissions:
   contents: read
-
-env:
-  # The girvi-sdk release whose rules the catalog follows. Go's checksum
-  # database makes a released version immutable, so this pin cannot change.
-  GIRVI_SDK: v0.0.2
 
 jobs:
   check:
@@ -22,12 +22,13 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5
         with:
-          go-version: '1.27.4'
+          go-version-file: go.mod
           cache: false
-      - run: go run "github.com/anant-barlota/girvi-sdk/cmd/girvi@${GIRVI_SDK}" registry check
+      - run: go tool girvi registry check
 
   publish:
     needs: check
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: write
