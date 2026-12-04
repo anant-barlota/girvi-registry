@@ -6,7 +6,7 @@
       "id": "girvi/webhook",
       "name": "Webhook",
       "author": "Girvi",
-      "description": "Posts loan events to a URL you choose, signed, so a spreadsheet, Zapier, Make or your own service can act on them.",
+      "description": "Posts loan events to a URL you choose, signed, so another app or your own service can act on them.",
       "homepage": "https://github.com/anant-barlota/girvi-sdk/tree/main/plugins/webhook",
       "license": "MIT",
       "versions": [
@@ -29,6 +29,27 @@
             "url": "https://github.com/anant-barlota/girvi-sdk/releases/download/webhook/v0.2.1/webhook-0.2.1.zip",
             "sha256": "6db71806ff3fe95af48d167aabb5b5b1a282aebdb31d4531337cb11468a4f4df",
             "size": 1440703
+          }
+        },
+        {
+          "version": "0.2.2",
+          "api": "girvi/v1",
+          "events": [
+            "loan.created",
+            "payment.received",
+            "loan.redeemed"
+          ],
+          "fields": [
+            "customer.name",
+            "customer.phone"
+          ],
+          "url_settings": [
+            "url"
+          ],
+          "bundle": {
+            "url": "https://github.com/anant-barlota/girvi-sdk/releases/download/webhook/v0.2.2/webhook-0.2.2.zip",
+            "sha256": "6011668d8e644d00bb9dd4b9ad132d05464f008d5c605a9976af860da8a675a3",
+            "size": 1440695
           }
         }
       ]
