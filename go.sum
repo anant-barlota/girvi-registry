@@ -1,5 +1,5 @@
-github.com/anant-barlota/girvi-sdk v0.0.8 h1:XpGB7EckO0Z+VwOp7xVo0fP8B28cB/BCWUoFhzexF1w=
-github.com/anant-barlota/girvi-sdk v0.0.8/go.mod h1:qQtgxfIPZAit6YLafB8oUzE+2MMTApu5pgO/zCsFnK0=
+github.com/anant-barlota/girvi-sdk v0.0.9 h1:Dk1SONuWSE8fe1VzPrlWwNeCGx1cbfYkTXwilb9fMy0=
+github.com/anant-barlota/girvi-sdk v0.0.9/go.mod h1:qQtgxfIPZAit6YLafB8oUzE+2MMTApu5pgO/zCsFnK0=
 github.com/golang-jwt/jwt/v5 v5.3.1 h1:kYf81DTWFe7t+1VvL7eS+jKFVWaUnK9cB1qbwn63YCY=
 github.com/golang-jwt/jwt/v5 v5.3.1/go.mod h1:fxCRLWMO43lRc8nhHWY6LGqRcf+1gQWArsqaEUEa5bE=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
