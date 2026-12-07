@@ -5,7 +5,7 @@ go 1.27.4
 tool github.com/anant-barlota/girvi-sdk/cmd/girvi
 
 require (
-	github.com/anant-barlota/girvi-sdk v0.0.8 // indirect
+	github.com/anant-barlota/girvi-sdk v0.0.9 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/modelcontextprotocol/go-sdk v1.8.0 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
