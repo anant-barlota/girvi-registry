@@ -51,6 +51,29 @@
             "sha256": "6011668d8e644d00bb9dd4b9ad132d05464f008d5c605a9976af860da8a675a3",
             "size": 1440695
           }
+        },
+        {
+          "version": "0.2.3",
+          "api": "girvi/v1",
+          "events": [
+            "loan.created",
+            "payment.received",
+            "loan.redeemed",
+            "loan.auctioned",
+            "auction.notice_sent"
+          ],
+          "fields": [
+            "customer.name",
+            "customer.phone"
+          ],
+          "url_settings": [
+            "url"
+          ],
+          "bundle": {
+            "url": "https://github.com/anant-barlota/girvi-sdk/releases/download/webhook/v0.2.3/webhook-0.2.3.zip",
+            "sha256": "cb2b3272206ba4de8cd7849b307fbe2e44672cba1aa97667c9f835731c26f7b0",
+            "size": 1441124
+          }
         }
       ]
     }
